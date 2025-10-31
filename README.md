@@ -111,7 +111,7 @@ git clone <url-do-repositorio>
 cd seminario-visumovimento
 ```
 
-2. **Instale as dependências**:
+2. **Instale as dependências (nem todas estão listadas no requirements, infelizmente)**:
 ```bash
 pip install -r requirements.txt
 ```

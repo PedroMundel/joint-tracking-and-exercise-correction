@@ -1,8 +1,5 @@
 # PickMotion - Visão Computacional Aplicada à Análise do Movimento
 
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/sVFtthmo)
-[![Open in Visual Studio Code](https://classroom.github.com/assets/open-in-vscode-2e0aaae1b6195c2367325f4f02e2d04e9abb55f0b24a779b69b11b9e10269abc.svg)](https://classroom.github.com/online_ide?assignment_repo_id=19553230&assignment_repo_type=AssignmentRepo)
-
 ## 📖 Sobre o Projeto
 
 **PickMotion** é um sistema de análise de movimento baseado em visão computacional desenvolvido para avaliar e corrigir a técnica de exercícios físicos em tempo real. O projeto utiliza detecção de pose humana através de keypoints para identificar padrões de movimento corretos e incorretos, fornecendo feedback automático sobre a postura durante a execução de exercícios.
@@ -258,11 +255,10 @@ python visualizing_infered_keypoints.py
 
 | Nome | Matrícula | Função |
 |------|-----------|--------|
-| Fernando de Assis Mota | 202202442 | Desenvolvimento |
-| Pedro Oliveira Coelho | 202108786 | Desenvolvimento |
-| Pedro Mundel Biffi | 202105864 | Desenvolvimento |
-| João Pedro de Souza | 202202446 | Desenvolvimento |
-| Rosimeire Alves da Silva | 202105866 | Desenvolvimento |
+| Fernando de Assis Mota | XXXXXXXXX | Desenvolvimento |
+| Pedro Oliveira Coelho | XXXXXXXXX | Desenvolvimento |
+| Pedro Mundel Biffi | 2XXXXXXXXX | Desenvolvimento |
+| João Pedro de Souza | XXXXXXXXX | Desenvolvimento |
 
 ## 🎤 Apresentações
 
@@ -294,6 +290,8 @@ python visualizing_infered_keypoints.py
 - [ ] Integração com sensores inerciais (IMU)
 - [ ] Desenvolvimento de aplicativo mobile
 - [ ] Análise em tempo real com feedback haptico
+- [ ] Improve and aprofundar a extração de heurísticas (ainda falha)
+- [ ] Melhorar reprodutibilidade
 
 ### Expansão Clínica
 
@@ -323,5 +321,5 @@ Para dúvidas, sugestões ou problemas:
 
 ---
 
-**PickMotion** - Transformando a análise de movimento através da visão computacional 🎯🏃‍♂️💻
+**PickMotion** - Transformando a análise de movimento através da visão computacional 
 
